@@ -1,5 +1,5 @@
-# network-client-monitor
-A lightweight Flask-based network scanning tool that detects active devices on a local network using ARP requests. Displays IP, MAC, hostname, and vendor information through a clean, modern web dashboard. Includes real-time scan results, vendor lookup, and automatic device sorting. Designed for learning, monitoring, and basic network analysis.
+# Network Client Monitor
+
 A Python-based network scanning tool with a beautiful web dashboard that discovers devices on your local network, identifies their MAC addresses, looks up vendor information, and displays everything in a modern, real-time interface.
 
 ## Features
